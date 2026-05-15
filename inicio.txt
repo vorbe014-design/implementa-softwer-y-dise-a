@@ -1,0 +1,20 @@
+inicio
+iniciar el programa y mostrar un mensaje de bienvenida 
+mostrar el menu principal con las diferentes areas de getion 
+leer la opcion elegida por el usuario
+si la opcion es gestionar de pacientes
+permitir agregarun nuevo paciente o ver los registros
+guardar o mostrar los datos ingresados
+si la opcion es gestion de citas
+permitir programar, modificar o elimnar citas
+validar que no se repitan horarios 
+si la opcion es registro de tratamientos 
+permitir agregar datos del trataiento realizado 
+guardar la informacion asociada al paciente
+si la opcion es consultar informacion 
+permitir buscar datos por nombre, fecha o tipo de registro
+mostrar los resultados encontrados 
+si la opcion es salir, finaliza el programa 
+si la opcion no es valida,mostrar aviso y vover al menu
+repetir hasta que el usuario decida salir
+fin
